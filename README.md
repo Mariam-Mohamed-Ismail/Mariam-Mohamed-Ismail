@@ -1,21 +1,17 @@
 <div align="center">
 
-<!-- ══════════════════════════════════════════════════════════════ -->
-<!--                    ANIMATED HEADER                           -->
-<!-- ══════════════════════════════════════════════════════════════ -->
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0010,30:1a0055,60:4c1d95,100:7c3aed&height=220&section=header&text=Mariam&fontSize=58&fontColor=e8d5ff&fontAlignY=45&desc=Game%20Developer%20%E2%9C%A6%20World%20Builder%20%E2%9C%A6%20Code%20Sorceress&descSize=16&descAlignY=68&animation=twinkling" width="100%"/>
 
 <!-- Moon Phases Strip -->
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&pause=800&color=C084FC&center=true&vCenter=true&width=700&lines=%F0%9F%8C%91+%F0%9F%8C%92+%F0%9F%8C%93+%F0%9F%8C%95+%F0%9F%8C%96+%F0%9F%8C%97+%F0%9F%8C%98+%F0%9F%8C%99+%F0%9F%8C%9A+%F0%9F%8C%9B+%F0%9F%8C%9C+%F0%9F%8C%9D" alt="moon phases"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&pause=800&color=C084FC&center=true&vCenter=true&width=700&lines=%F0%9F%8C%91+%F0%9F%8C%92+%F0%9F%8C%93+%F0%9F%8C%95+%F0%9F%8C%96+%F0%9F%8C%97+%F0%9F%8C%98+%F0%9F%8C%99" alt="moon phases"/>
 
 </div>
 
 ---
 
-<!-- ══════════════════════════════════════════════════════════════ -->
-<!--                      ABOUT ME                                -->
-<!-- ══════════════════════════════════════════════════════════════ -->
+
 
 <table>
 <tr>
@@ -39,8 +35,7 @@ Art magic that hits different at 3am.
 </td>
 <td width="40%" align="center" valign="top">
 
-<!-- PIXEL CHARACTER — paste your pixel girl gif here -->
-<!-- Replace the img src below with your actual hosted gif URL -->
+
 <img width="256" height="256" alt="pixellab-animate-the-image-i-gave-you-i-1781790739518" src="https://github.com/user-attachments/assets/7b977980-e110-4dfb-b992-423c05ebb32f" />
 
 
@@ -54,9 +49,7 @@ Art magic that hits different at 3am.
 
 ---
 
-<!-- ══════════════════════════════════════════════════════════════ -->
-<!--               ENGINES & LANGUAGES                            -->
-<!-- ══════════════════════════════════════════════════════════════ -->
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=A855F7&width=480&lines=%E2%96%B6+Engines+%26+Languages" alt="Engines"/>
 
@@ -64,6 +57,8 @@ Art magic that hits different at 3am.
 
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0e1128?style=for-the-badge&logo=unrealengine&logoColor=white)
+
+
 ![C#](https://img.shields.io/badge/C%23-6d28d9?style=for-the-badge&logo=csharp&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-4c1d95?style=for-the-badge&logo=cplusplus&logoColor=white)
 
@@ -71,9 +66,7 @@ Art magic that hits different at 3am.
 
 ---
 
-<!-- ══════════════════════════════════════════════════════════════ -->
-<!--                    TOOLS I USE                               -->
-<!-- ══════════════════════════════════════════════════════════════ -->
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=A855F7&width=480&lines=%E2%96%B6+Tools+I+Use" alt="Tools"/>
 
@@ -88,9 +81,6 @@ Art magic that hits different at 3am.
 
 ---
 
-<!-- ══════════════════════════════════════════════════════════════ -->
-<!--              ADD YOUR GIF HERE                               -->
-<!-- ══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
@@ -101,9 +91,7 @@ Art magic that hits different at 3am.
 
 
 
-<!-- ══════════════════════════════════════════════════════════════ -->
-<!--                    FIND ME                                   -->
-<!-- ══════════════════════════════════════════════════════════════ -->
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=A855F7&width=480&lines=%E2%96%B6+Find+Me" alt="Find Me"/>
 
@@ -116,13 +104,11 @@ Art magic that hits different at 3am.
 
 ---
 
-<!-- ══════════════════════════════════════════════════════════════ -->
-<!--                  CLOSING QUOTE                               -->
-<!-- ══════════════════════════════════════════════════════════════ -->
+
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&pause=2000&color=7C3AED&center=true&vCenter=true&width=700&multiline=true&height=80&lines=%E2%80%9CThe+game+is+never+just+a+game.;It%27s+a+world+you+built+from+nothing+%E2%80%94;and+gave+someone+a+place+to+feel+alive.%E2%80%9D" alt="quote"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&pause=2000&color=7C3AED&center=true&vCenter=true&width=700&multiline=true&height=80&lines=%E2%80%9CThe+game+is+never+just+a+game.;It%27s+a+world+you+built+from+nothing;and+gave+someone+a+place+to+feel+alive.%E2%80%9D" alt="quote"/>
 
 *— by Mariam, probably at 3am ✦*
 
